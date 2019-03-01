@@ -1,5 +1,3 @@
-## **Roadmap**
-
 ### Functionality:
 
 -   [x] Add support for different types of data source
