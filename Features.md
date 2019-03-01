@@ -24,3 +24,4 @@
   - Number of matching results
   - Rendered results list
   - Keyboard event object
+- Lightweight just `4KB` minimized 
