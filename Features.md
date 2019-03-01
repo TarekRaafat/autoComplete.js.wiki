@@ -1,0 +1,26 @@
+- Dynamic `data` src
+- Multiple searchable `keys`
+- Sort rendered results dynamically
+- Set placeholder
+- Select input field dynamically [id, class, tag, etc...]
+- Threshold for minimum characters to fire engine
+- Two different unique types of search engine [Strict, Loose]
+- Select rendered results list dynamically to be detached if needed
+- Manipulate rendered result item element
+- Highlight matching results characters
+- Set maximum results rendered in the list
+- onSelection data feedback object
+  - Event object
+  - Query string
+  - Number of matching results
+  - Rendered results list
+  - Selection object
+    - Index
+    - Key
+    - Matched html element
+    - Value
+- Event emitter on input field events `(Under "details")`
+  - Query string
+  - Number of matching results
+  - Rendered results list
+  - Keyboard event object
