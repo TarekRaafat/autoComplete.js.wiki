@@ -27,3 +27,8 @@
 - Lightweight just `4KB` minimized 
 - Pure Vanilla Javascript
 - Zero Dependencies
+- Simple & Easy to use
+- Extremely Lightweight
+- Blazing Fast
+- Versatile
+- Hackable & highly customizable
