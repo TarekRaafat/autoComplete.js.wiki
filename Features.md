@@ -2,9 +2,15 @@
 - Multiple searchable `keys`
 - Sort rendered results dynamically
 - Set placeholder
-- Select input field dynamically [id, class, tag, etc...]
+- Select input field dynamically
+  - ID
+  - Class
+  - Tag
+  - etc...
 - Threshold for minimum characters to fire engine
-- Two different unique types of search engine [Strict, Loose]
+- Two different unique types of search engine
+  - Strict
+  - Loose
 - Select rendered results list dynamically to be detached if needed
 - Manipulate rendered result item element
 - Highlight matching results characters
