@@ -25,3 +25,5 @@
   - Rendered results list
   - Keyboard event object
 - Lightweight just `4KB` minimized 
+- Pure Vanilla Javascript
+- Zero Dependencies
