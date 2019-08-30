@@ -42,3 +42,13 @@
 -   [ ] Better resultsList navigation [Without loosing cursor]
 -   [ ] Add more use examples & cases of the library to the documentation
 -   [ ] Better code compression / optimization for the library to squeeze it under [5kb]
+
+### Plugins:
+
+-   [ ] Recent / Most Searches
+-   [ ] Inline Suggestions
+-   [ ] Input Tags
+-   [ ] Virtual Scrolling
+-   [ ] Results List Category Separator
+-   [ ] IndexedDB for large data sets handling & offline usage
+-   [ ] Themes / Styles & Interactions
