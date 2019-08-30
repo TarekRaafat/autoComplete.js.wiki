@@ -12,26 +12,33 @@
 -   [x] Results list Keyboard `ARROW` or `TAB` Navigation
 -   [x] Enhance error Handling (Ongoing)
 -   [x] Number of matching results
--   [ ] Results Lazy Load/Pagination for External data source
 -   [x] Multiple searchable `keys` for data `src`
--   [ ] Reload data `src` on data change
 -   [x] Event emitter on input field events
+-   [x] Handling large data sets
+-   [x] Event emitter fires on cleared empty input field state
+-   [x] Query Interception & Manipulation
+-   [ ] Automatic deep search over all keys in multiple nested object data source
+-   [ ] Improve Promise usage for external data source handling
+-   [ ] Add weights on nearest possible results
 
 ### Usability:
 
--   [x] New designs for inspiration (Ongoing)
-    -   [x] Styles
-    -   [x] Interactions
 -   [x] Avail Gzip files options
 -   [x] Comprehensive data feedback on user selection
 -   [x] Dynamic input field selector
 -   [x] Minimum characters length before results start getting rendered for more focused results
--   [ ] More Results indicator if there are more than displayed
--   [ ] No matches found response & text
--   [ ] Inline autocomplete nearest result
--   [ ] Centralize Default values holder for easy access
+-   [x] No matches found response & text
 -   [x] API for Rendered result item customization
 -   [x] API for Rendered results list customization
--   [ ] Add more use cases & examples to documentation
 -   [x] Capability for multiple instances
--   [x] Render `results` in default case
+-   [x] Render results in default case
+-   [x] Render resultsList & resultItem in different/custom elements
+-   [x] HTML elements ContentEditable Input Support
+-   [x] Serve results without rendering list through resultsList.render API
+-   [x] Custom Search Engine Capability
+-   [ ] ShadowDom Support
+-   [ ] API support for customNavigation
+-   [ ] API support for customEventTriggers & customTriggerConditions
+-   [ ] Better resultsList navigation [Without loosing cursor]
+-   [ ] Add more use examples & cases of the library to the documentation
+-   [ ] Better code compression / optimization for the library to squeeze it under [5kb]
