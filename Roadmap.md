@@ -36,9 +36,9 @@
 -   [x] HTML elements ContentEditable Input Support
 -   [x] Serve results without rendering list through resultsList.render API
 -   [x] Custom Search Engine Capability
--   [ ] ShadowDom Support
--   [ ] API support for customNavigation
--   [ ] API support for customEventTriggers & customTriggerConditions
+-   [x] ShadowDom Support
+-   [x] API support for customNavigation
+-   [x] API support for customEventTriggers & customTriggerConditions
 -   [ ] Better resultsList navigation [Without loosing cursor]
 -   [ ] Add more use examples & cases of the library to the documentation
 -   [ ] Better code compression / optimization for the library to squeeze it under [5kb]
